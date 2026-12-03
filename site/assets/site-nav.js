@@ -1,0 +1,15 @@
+(()=>{'use strict';
+ const header=document.querySelector('.evnav');if(!header)return;
+ const groups=header.querySelector('.evnav-groups'),toggle=header.querySelector('.evnav-toggle'),details=[...header.querySelectorAll('.evnav-group')];
+ const mobile=window.matchMedia('(max-width:980px)');
+ const closeAll=(except)=>details.forEach(d=>{if(d!==except)d.open=false});
+ const setMobile=(open)=>{groups.dataset.open=String(open);toggle.setAttribute('aria-expanded',String(open));if(!open)closeAll()};
+ header.dataset.js='true';setMobile(false);
+ toggle.addEventListener('click',()=>setMobile(groups.dataset.open!=='true'));
+ details.forEach(d=>d.addEventListener('toggle',()=>{if(d.open)closeAll(d)}));
+ document.addEventListener('click',ev=>{if(!header.contains(ev.target)){closeAll();if(mobile.matches)setMobile(false)}});
+ document.addEventListener('keydown',ev=>{if(ev.key==='Escape'){let active=details.find(d=>d.open);if(active){active.open=false;active.querySelector('summary').focus()}else if(mobile.matches&&groups.dataset.open==='true'){setMobile(false);toggle.focus()}}});
+ groups.addEventListener('click',ev=>{if(ev.target.closest('a')){closeAll();if(mobile.matches)setMobile(false)}});
+ const resize=()=>{closeAll();setMobile(false)};
+ if(mobile.addEventListener)mobile.addEventListener('change',resize);else mobile.addListener(resize);
+})();

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 278" role="img" aria-label="Original futuristic electric vehicle concept illustration">
+<defs>
+ <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b5e9f0"/><stop offset=".33" stop-color="#427d89"/><stop offset=".46" stop-color="#1d4151"/><stop offset=".8" stop-color="#101c2a"/><stop offset="1" stop-color="#3a6271"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#112f42"/><stop offset=".45" stop-color="#30556d"/><stop offset="1" stop-color="#071522"/></linearGradient>
+ <linearGradient id="side" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#164351"/><stop offset=".48" stop-color="#4d9fa6"/><stop offset="1" stop-color="#223545"/></linearGradient>
+ <linearGradient id="beam"><stop stop-color="#75e5ee" stop-opacity=".8"/><stop offset="1" stop-color="#6edbe9" stop-opacity="0"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#43d4db" stop-opacity=".21"/><stop offset="1" stop-color="#43d4db" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ground"><stop stop-color="#2ad9d7" stop-opacity="0"/><stop offset=".5" stop-color="#2ad9d7" stop-opacity=".42"/><stop offset="1" stop-color="#2ad9d7" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#264a5e" stroke-width=".8" fill="none" opacity=".5"/></pattern>
+</defs>
+<rect x="0" y="0" width="680" height="278" rx="15" fill="#080f1c"/>
+<rect width="680" height="278" rx="15" fill="url(#grid)"/>
+<ellipse cx="340" cy="147" rx="300" ry="136" fill="url(#glow)"/>
+<!-- horizon perspective and instrumentation markers -->
+<g fill="none" stroke="#2a4e65" stroke-width="1" opacity=".7"><path d="M26 207H654M26 225H654M26 248H654M35 267H645M190 207 80 278M240 207 175 278M290 207 260 278M340 207V278M390 207 420 278M440 207 505 278M490 207 600 278"/><path d="M45 36V18h28M635 36V18h-28M45 247v18h28M635 247v18h-28"/></g>
+<path d="M48 211H631" stroke="url(#ground)" stroke-width="3"/>
+<ellipse cx="337" cy="215" rx="254" ry="19" fill="#030710" opacity=".85"/>
+<ellipse cx="337" cy="208" rx="233" ry="12" fill="#34d6d7" opacity=".12"/>
+<!-- car silhouette -->
+<path d="M96 175Q90 160 104 149L141 135 198 119 255 69Q274 52 315 50H380Q418 50 448 71L506 116 568 133Q591 139 599 159L603 184Q603 197 588 199H560Q558 166 526 164Q492 165 487 200H217Q215 166 183 164Q148 165 144 199H113Q97 197 96 175Z" fill="url(#body)" stroke="#94c8d0" stroke-width="1.6"/>
+<path d="M113 150 200 128 268 76Q282 62 316 62h60q29 0 58 17l55 43-149 3-140 6Z" fill="url(#glass)" stroke="#7298aa" stroke-width="1.3"/>
+<path d="m275 78-42 39 102-1V67h-19q-26 0-41 11Zm72-11v49l128-1-46-32q-28-16-53-16Z" fill="#0a1728"/>
+<path d="m282 80-36 31 82-1V71h-12q-21 0-34 9Zm72-9v38l104-1-35-24q-23-13-47-13Z" fill="url(#glass)"/>
+<path d="M237 124 232 174l-9 17M338 125v64M481 126l5 47M110 159 142 165m421-15 31 7" fill="none" stroke="#0e2535" stroke-width="2"/>
+<path d="M225 155q100 1 248-10l20 17-13 22H224z" fill="url(#side)" opacity=".55"/>
+<path d="M219 193H483" stroke="#74eddd" stroke-width="4" stroke-linecap="round"/>
+<path d="M226 193H476" stroke="#c3ffff" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M108 158h33l12 7h-46" fill="#8debf7"/><path d="M530 144h42l19 11h-31Z" fill="#c9ff72"/>
+<path d="M576 153 655 174 655 183 589 158Z" fill="url(#beam)" opacity=".5"/>
+<path d="M261 143h20m96-3h20" stroke="#a8d5df" stroke-width="2.6" stroke-linecap="round"/>
+<!-- wheels with technical rim details -->
+<g fill="#060c16" stroke="#658696" stroke-width="2.5">
+ <circle cx="183" cy="193" r="34"/><circle cx="526" cy="193" r="34"/>
+</g>
+<g fill="#112b3c" stroke="#5cced2" stroke-width="1.8"><circle cx="183" cy="193" r="22"/><circle cx="526" cy="193" r="22"/></g>
+<g stroke="#92b9c6" stroke-width="2.8" stroke-linecap="round"><path d="M183 175v36m-18-18h36m-31-13 26 26m0-26-26 26M526 175v36m-18-18h36m-31-13 26 26m0-26-26 26"/></g>
+<g fill="#0b1724" stroke="#ccf8ee" stroke-width="1.3"><circle cx="183" cy="193" r="6"/><circle cx="526" cy="193" r="6"/></g>
+<!-- battery-cell architecture, visual annotation not measured data -->
+<g transform="translate(263 165)" fill="#57e7d2" opacity=".87"><rect width="18" height="9" rx="2"/><rect x="22" width="18" height="9" rx="2"/><rect x="44" width="18" height="9" rx="2"/><rect x="66" width="18" height="9" rx="2"/><rect x="88" width="18" height="9" rx="2"/><rect x="110" width="18" height="9" rx="2"/></g>
+<path d="M345 176V239h-48" fill="none" stroke="#6eead9" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="345" cy="176" r="3.5" fill="#b3fff1"/>
+<!-- top graphic status strip -->
+<g fill="#77d4d3"><circle cx="29" cy="29" r="3"/><circle cx="29" cy="247" r="3"/><circle cx="651" cy="29" r="3"/><circle cx="651" cy="247" r="3"/></g>
+<g stroke="#5d899e" stroke-width="1.2"><path d="M37 29h57M586 29h57M37 247h37M606 247h37"/></g>
+</svg>
