@@ -1,0 +1,3 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');const path=require('node:path');const context={module:{exports:{}},console};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../site/used-ev-comparison.js'),'utf8'),context);const {calculate}=context.module.exports;
+const v={years:2,km:10000,rate:.2,loss:0,newPrice:20000,newResale:10000,newCons:20,newAnnual:500,usedPrice:12000,usedResale:5000,usedCons:25,usedAnnual:800,usedReserve:1000};const r=calculate(v);assert.equal(r[0],11800);assert.equal(r[1],10600);assert.equal(r[4],1200);assert.equal(calculate({...v,loss:100}),null);
+console.log("used-ev-comparison regression passed");
